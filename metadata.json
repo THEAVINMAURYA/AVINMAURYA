@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "final with maya",
+  "description": "Sovereign Financial Node with Maya AI Companion Integration"
+}
